@@ -188,3 +188,7 @@ function fibonacci(n: number): number[] {
 
 console.log(fibonacci(7));
 // [0, 1, 1, 2, 3, 5, 8]
+
+
+
+
