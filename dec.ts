@@ -12,12 +12,12 @@ console.log(secondSmallest([10, 5, 20, 3, 8]));
 
 
 
-// function mergeArrays(arr1: number[], arr2: number[]): number[] {
-//   return [...new Set([...arr1, ...arr2])];
-// }
+function mergeArrays(arr1: number[], arr2: number[]): number[] {
+  return [...new Set([...arr1, ...arr2])];
+}
 
-// console.log(mergeArrays([1, 2, 3], [3, 4, 5]));
-// // [1, 2, 3, 4, 5]
+console.log(mergeArrays([1, 2, 3], [3, 4, 5]));
+// [1, 2, 3, 4, 5]
 
 
 
