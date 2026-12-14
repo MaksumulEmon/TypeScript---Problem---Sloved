@@ -37,18 +37,18 @@ console.log(isLeapYear(2024));
 
 
 
-// function countFrequency(numbers: number[]): Record<number, number> {
-//   const frequency: Record<number, number> = {};
+function countFrequency(numbers: number[]): Record<number, number> {
+  const frequency: Record<number, number> = {};
 
-//   for (const num of numbers) {
-//     frequency[num] = (frequency[num] || 0) + 1;
-//   }
+  for (const num of numbers) {
+    frequency[num] = (frequency[num] || 0) + 1;
+  }
 
-//   return frequency;
-// }
+  return frequency;
+}
 
-// console.log(countFrequency([1, 2, 2, 3, 1, 2]));
-// // { '1': 2, '2': 3, '3': 1 }
+console.log(countFrequency([1, 2, 2, 3, 1, 2]));
+// { '1': 2, '2': 3, '3': 1 }
 
 
 
