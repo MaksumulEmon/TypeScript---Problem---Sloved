@@ -53,12 +53,12 @@ console.log(countFrequency([1, 2, 2, 3, 1, 2]));
 
 
 
-function capitalizeWords(str: string): string {
-  return str
-    .split(" ")
-    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-    .join(" ");
-}
+// function capitalizeWords(str: string): string {
+//   return str
+//     .split(" ")
+//     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+//     .join(" ");
+// }
 
-console.log(capitalizeWords("hello typescript world"));
-// Hello Typescript World
+// console.log(capitalizeWords("hello typescript world"));
+// // Hello Typescript World
